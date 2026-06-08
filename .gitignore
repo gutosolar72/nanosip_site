@@ -21,3 +21,4 @@ Thumbs.db
 system_manager.ini
 
 app/services/credentials/pagseguro.json
+static/download/NanoSIP_Installer.*

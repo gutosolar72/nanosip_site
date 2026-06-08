@@ -1,0 +1,223 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    line-height: 1.6;
+    background-color: #f4f4f4;
+    color: #333;
+}
+
+/* Conteúdo principal com margens laterais e largura máxima */
+main {
+    max-width: 1100px; /* limite da largura central */
+    margin: 40px auto; /* centraliza horizontalmente */
+    padding: 0 40px; /* margem interna lateral */
+    background: #fff;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.05);
+}
+
+/* Ajustes de seções internas */
+section {
+    margin-bottom: 40px;
+}
+
+section h2 {
+    color: #003366;
+    margin-top: 0;
+}
+
+/* Cabeçalho */
+header {
+    background: #003366;
+    color: #fff;
+    padding: 15px 40px;
+}
+
+.header-top {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    position: relative;
+}
+
+.logo-section {
+    display: flex;
+    align-items: center;
+}
+
+.logo-img {
+    width: 120px;
+    height: auto;
+    margin-right: 10px;
+}
+
+.logo .nanosip {
+    font-family: 'Poppins', sans-serif;
+    font-size: 2rem;
+    font-weight: 800;
+}
+
+.logo .connect {
+    font-family: 'Poppins', sans-serif;
+    font-size: 1.4rem;
+    font-weight: 700;
+    color: #00aaff;
+}
+
+.title-container {
+    margin-left: 20px;
+    flex-grow: 1;
+}
+
+.subtitle {
+    font-size: 1.2rem;
+    margin-top: 5px;
+}
+
+/* Miniaturas sobrepostas no cabeçalho */
+.header-thumbnails {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+}
+
+.header-thumbnails .thumb {
+    width: 110px; /* aumentadas */
+    height: auto;
+    border-radius: 6px;
+    margin-left: -25px;
+    border: 2px solid #fff;
+    box-shadow: 0 0 5px rgba(0,0,0,0.3);
+}
+
+/* Links do cabeçalho (à direita) */
+.header-links {
+    display: flex;
+    justify-content: flex-end;
+    margin-top: 10px;
+    padding-right: 10px;
+}
+
+.header-links a {
+    color: #fff;
+    text-decoration: none;
+    margin-left: 15px;
+    font-weight: bold;
+    transition: color 0.3s;
+}
+
+.header-links a:hover {
+    color: #00aaff;
+}
+
+/* Carrossel */
+.carousel {
+    position: relative;
+    max-width: 900px;
+    margin: 30px auto;
+    overflow: hidden;
+    background-color: #002244;
+    border-radius: 10px;
+    padding: 10px;
+}
+
+.carousel-images {
+    display: flex;
+    transition: transform 0.5s ease-in-out;
+}
+
+.carousel-slide {
+    min-width: 100%;
+    max-height: 400px;
+    object-fit: contain;
+    border-radius: 5px;
+    display: block;
+    margin: 0 auto;
+}
+
+/* Botões do carrossel */
+.prev, .next {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    background-color: rgba(0,0,0,0.5);
+    color: #fff;
+    border: none;
+    font-size: 2rem;
+    padding: 5px 15px;
+    cursor: pointer;
+    border-radius: 50%;
+    z-index: 10;
+}
+
+.prev { left: 10px; }
+.next { right: 10px; }
+
+.prev:hover, .next:hover {
+    background-color: rgba(0,0,0,0.8);
+}
+
+/* Rodapé */
+.site-footer {
+    background-color: #003366;
+    color: #fff;
+    padding: 20px 40px;
+    font-size: 0.9rem;
+    margin-top: 40px;
+}
+
+.footer-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.footer-left p {
+    margin: 5px 0;
+}
+
+.footer-right a {
+    color: #fff;
+    text-decoration: none;
+    margin-left: 15px;
+    transition: color 0.3s;
+}
+
+.footer-right a:hover {
+    color: #00aaff;
+}
+
+/* Responsivo */
+@media (max-width: 768px) {
+    main {
+        padding: 0 20px;
+        margin: 20px;
+    }
+
+    .header-top {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .header-thumbnails {
+        position: static;
+        transform: none;
+        margin-top: 10px;
+    }
+
+    .header-links {
+        justify-content: center;
+        margin-top: 10px;
+    }
+
+    .header-thumbnails .thumb {
+        width: 80px;
+        margin-left: -15px;
+    }
+}
+

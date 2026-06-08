@@ -1,0 +1,65 @@
+{% extends "base.html" %}
+
+{% block content %}
+<!-- Hero / Topo -->
+<section id="hero" class="hero">
+    <h2>NanoSIP — Telefonia IP compacta e inteligente para condomínios.</h2>
+    <p>Interligue portarias, entradas e unidades residenciais com áudio, vídeo e gravação de chamadas em uma solução leve, confiável e fácil de implantar.</p>
+</section>
+
+<!-- Sobre -->
+<section id="sobre">
+    <h2>Sobre o NanoSIP</h2>
+    <p>O NanoSIP é uma solução compacta de telefonia IP desenvolvida para atender as necessidades de condomínios residenciais e empresariais, especialmente em suas portarias e sistemas de controle de acesso.</p>
+    <p>Com versões adaptadas para diferentes cenários — <strong>NanoSIP_VM</strong> (máquina virtual) e <strong>NanoSIP_Rasp</strong> (Raspberry Pi) — o sistema permite interligar porteiros, interfones, câmeras e centrais em uma mesma rede SIP local, oferecendo comunicação rápida e estável entre portaria e moradores.</p>
+    <ul>
+        <li>Áudio e vídeo em tempo real</li>
+        <li>Gravação de chamadas</li>
+        <li>Filas e ramais personalizáveis</li>
+        <li>Monitoramento e relatórios via interface web</li>
+    </ul>
+</section>
+
+<!-- Funcionalidades -->
+<section id="funcionalidades">
+    <h2>Funcionalidades principais</h2>
+    <ul>
+        <li>📞 Telefonia IP completa: suporte a áudio e vídeo, compatível com protocolos SIP.</li>
+        <li>🎥 Integração com câmeras IP e porteiros eletrônicos.</li>
+        <li>💾 Gravação automática de chamadas.</li>
+        <li>🧭 Interface web intuitiva para gerenciamento e relatórios.</li>
+        <li>⚡ Versão leve e otimizada para rodar em hardware reduzido.</li>
+        <li>🔄 Integração simples com sistemas de controle de acesso existentes.</li>
+        <li>🔐 Segurança e estabilidade projetadas para operação contínua.</li>
+    </ul>
+</section>
+
+<!-- Benefícios -->
+<section id="beneficios">
+    <h2>Benefícios e diferenciais</h2>
+    <ul>
+        <li>🚀 Rápida implantação: instalação em minutos, mesmo em redes simples.</li>
+        <li>🧠 Design modular: expansível conforme o crescimento do condomínio.</li>
+        <li>💰 Baixo custo de licenciamento: versões acessíveis para diferentes necessidades.</li>
+        <li>🌎 Acesso remoto e monitoramento online.</li>
+        <li>🧩 Compatível com hardware comum: sem necessidade de equipamentos proprietários.</li>
+    </ul>
+</section>
+
+<!-- Demonstrações / prints -->
+<section id="demos">
+    <h2>Demonstrações e prints</h2>
+    <div class="carousel">
+        <button class="prev" onclick="prevSlide()">❮</button>
+        <div class="carousel-images">
+            <img src="{{ url_for('static', filename='images/nanosip_config.png') }}" class="carousel-slide" alt="Config">
+            <img src="{{ url_for('static', filename='images/nanosip_painel.png') }}" class="carousel-slide" alt="Painel">
+            <img src="{{ url_for('static', filename='images/nanosip_relatorio.png') }}" class="carousel-slide" alt="Relatorio">
+            <img src="{{ url_for('static', filename='images/nanosip_users.png') }}" class="carousel-slide" alt="Usuarios">
+        </div>
+        <button class="next" onclick="nextSlide()">❯</button>
+    </div>
+</section>
+
+{% endblock %}
+
